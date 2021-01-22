@@ -12,6 +12,8 @@ WallStreetBets rise in populatrity during the pandemic has created opportunities
 
 This tracker will act as a tool for creating investment indicators.
 
+
+
 ## Sentiment Analysis
 
 Sentiment analysis is the act of defining the sentiment of a given text string. This form of data analysis is used across many industries to determine how groups of people 'feel' about a particular subject.
