@@ -1,4 +1,4 @@
-[Snoowrap Docs](https://not-an-aardvark.github.io/snoowrap/Subreddit.html)
+[Snoowrap Docs](https://not-an-aardvark.github.io/snoowrap/Subreddit.html)\n
 [Meaning Cloud Docs](https://www.meaningcloud.com/developer/sentiment-analysis/doc/2.1)
 
 # Reddit Sentiment Tracker
